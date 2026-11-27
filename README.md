@@ -1,3 +1,4 @@
 Capturas:
 <img width="985" height="814" alt="image" src="https://github.com/user-attachments/assets/89857877-65a9-4c05-8590-6b264af564a9" />
 
+Es una aplicacion Boletin de calificaciones esta para llevar las notas de un estudiante donde pones su nombre, eliges la tanda, escoges una materia, metes cuatro notas del 0 al 100 y marcas si cumplió asistencia. Si te falta llenar algo o pones una nota inválida, te sale un aviso para corregir. Con las cuatro notas saca el promedio de la materia y revisa si no pasó por asistencia, si aprobó con 70 o más, si va a recuperación entre 60 y 69.99 o si quemó con menos de 60, y va mandando todo a la lista. Cuando le das a mostrar resumen, calcula el promedio general y te dice cómo quedó el estudiante en total, si aprobó todo, si tiene recuperación o si quemó alguna materia. Al final, limpiar devuelve todo a cero como al principio y salir cierra el programa.
